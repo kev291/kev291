@@ -21,4 +21,4 @@ jobs:
           committer_branch: metrics-renders
           committer_message: "chore: update metrics"
           plugin_calendar: yes
-          plugin_calendar_limit: 0
+          plugin_calendar_limit: 1
