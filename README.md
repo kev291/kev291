@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![GitHub Metrics](https://raw.githubusercontent.com/kev291/kev291/metrics-renders/github-metrics.svg)
+![GitHub Metrics](https://github.com/kev291/kev291/blob/metrics-renders/github-metrics.svg)
 
 <!--
 **kev291/kev291** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
